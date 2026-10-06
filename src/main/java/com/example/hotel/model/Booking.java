@@ -31,6 +31,7 @@ public class Booking {
     public Booking() {
     }
 
+    // Constructur for creating booking
     public Booking(int id, String guestName, String roomType, int numberOfGuests, double totalPrice) {
         this.id = id;
         this.guestName = guestName;
