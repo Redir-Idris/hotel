@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Pattern;
 
 public class Booking {
 
-    // Id generator
+    // ID generator
     private int id;
 
     // Guest name
@@ -16,8 +16,8 @@ public class Booking {
 
     // Room Type
     @NotBlank(message = "Room type must not be blank")
-    @Pattern(regexp = "Enkel|Dubbel|Svit",
-    message = "Room type must be Enkelrum, Dubbelrum or Svit")
+    @Pattern(regexp = "Single|Double|Suit",
+    message = "Room type must be Single room, Double room or Suit")
     private String roomType;
 
     // Number of guest allowed per room
@@ -31,7 +31,7 @@ public class Booking {
     public Booking() {
     }
 
-    // Constructur for creating booking
+    // Constructor for creating booking
     public Booking(int id, String guestName, String roomType, int numberOfGuests, double totalPrice) {
         this.id = id;
         this.guestName = guestName;
