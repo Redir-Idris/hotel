@@ -1,6 +1,5 @@
 package com.example.hotel.security;
 
-import org.springframework.boot.web.server.servlet.Session;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
@@ -58,7 +57,7 @@ public class SecurityConfig {
                 .roles("ADMIN")
                 .build();
 
-        return new InMemoryUserDetailsManager(user, admin)
+        return new InMemoryUserDetailsManager(user, admin);
     }
 
     // Cryp pw
